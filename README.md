@@ -6,12 +6,6 @@ Create printable graph, dot, lined, music and isometric paper with exact spacing
 
 **Full Executive Portfolio: [productbyronee.me](https://productbyronee.me)**
 
-## Preview
-
-![Desktop preview](docs/preview-desktop.png)
-
-![Phone preview](docs/preview-phone.png)
-
 ## Overview
 
 Free printable paper generator for graph, dot, lined, music and isometric sheets with SVG export. It is an original free local-first web app inspired by a general feature category, not a clone and not affiliated with any site mentioned in the source catalogue. No payment, no server account and no password. Optional profile is stored only in the browser.
