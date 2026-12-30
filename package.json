@@ -1,0 +1,11 @@
+{
+  "name": "paper-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Free printable paper generator for graph, dot, lined, music and isometric sheets with SVG export.",
+  "scripts": {
+    "test": "node --test"
+  }
+}
